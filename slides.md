@@ -34,11 +34,15 @@ You can overlay text like this.
 
 ## Algorithmic Complexity
 
-For an algorithm with **O(n log n)** complexity:
+---
 
-\[
+## Algorithmic Complexity
+
+For an algorithm with **$O(n \log n)$** complexity:
+
+$$
 T(n) = n \log n + c
-\]
+$$
 
 ---
 
