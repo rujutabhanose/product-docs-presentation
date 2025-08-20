@@ -43,6 +43,13 @@ For an algorithm with **$O(n \log n)$** complexity:
 $$
 T(n) = n \log n + c
 $$
+Inline math: $E = mc^2$
+
+Block math:
+
+$$
+\frac{d}{dx}e^x = e^x
+$$
 
 ---
 
